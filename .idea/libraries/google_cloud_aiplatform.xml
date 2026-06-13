@@ -1,0 +1,64 @@
+<component name="libraryTable">
+  <library name="google.cloud.aiplatform" type="repository">
+    <properties maven-id="com.google.cloud:google-cloud-aiplatform:3.43.0" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/google-cloud-aiplatform-3.43.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-api-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/jsr305-3.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/error_prone_annotations-2.26.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-stub-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-protobuf-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-protobuf-lite-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/api-common-2.30.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/auto-value-annotations-1.10.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/javax.annotation-api-1.3.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/j2objc-annotations-3.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/protobuf-java-3.25.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/proto-google-common-protos-2.38.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-google-common-protos-2.38.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/failureaccess-1.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/checker-qual-3.42.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/proto-google-cloud-aiplatform-v1beta1-0.59.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/proto-google-cloud-aiplatform-v1-3.43.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/guava-33.1.0-jre.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/gax-2.47.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/google-auth-library-credentials-1.23.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/opencensus-api-0.31.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-context-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/google-auth-library-oauth2-http-1.23.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/google-http-client-1.44.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/httpclient-4.5.14.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/commons-codec-1.16.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/httpcore-4.4.16.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/opencensus-contrib-http-util-0.31.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/google-http-client-gson-1.44.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/opentelemetry-api-1.37.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/opentelemetry-context-1.37.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/gax-grpc-2.47.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-inprocess-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-core-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/annotations-4.1.1.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/animal-sniffer-annotations-1.23.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-alts-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-grpclb-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/conscrypt-openjdk-uber-2.5.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-auth-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-netty-shaded-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-util-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/perfmark-api-0.27.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-googleapis-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-xds-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/opencensus-proto-0.2.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-services-1.62.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/re2j-1.7.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/threetenbp-1.6.9.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/proto-google-iam-v1-1.33.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/grpc-google-iam-v1-1.33.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/gson-2.10.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/protobuf-java-util-3.25.3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
